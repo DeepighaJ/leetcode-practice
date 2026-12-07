@@ -30,6 +30,14 @@ Difficulty: Easy
 <strong>Output:</strong> [3,4,6,16,17]
 </pre>
 
+<pre>
+Complexity Analysis
+- Time Complexity: O(n)
+- Space Complexity: O(n)
+
+Key Takeaway
+Running Sum = Previous Prefix Sum + Current Element
+</pre>
 <p>&nbsp;</p>
 <p><strong>Constraints:</strong></p>
 
